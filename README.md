@@ -1,2 +1,2 @@
 # GuiaCurso_Valen
-Repositorio para ir dejando la guia de implementación
+Este es el primer repositorio hecho por esta cuenta, destinado a guardar la guía de implementación.
